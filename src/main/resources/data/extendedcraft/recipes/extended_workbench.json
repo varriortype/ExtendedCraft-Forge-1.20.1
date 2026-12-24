@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ODO",
+    "DCD",
+    "OOO"
+  ],
+  "key": {
+    "O": { "item": "minecraft:obsidian" },
+    "D": { "item": "minecraft:diamond" },
+    "C": { "item": "minecraft:crafting_table" }
+  },
+  "result": {
+    "item": "extendedcraft:extended_workbench"
+  }
+}

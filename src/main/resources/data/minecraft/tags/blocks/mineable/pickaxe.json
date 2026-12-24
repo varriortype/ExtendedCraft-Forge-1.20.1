@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "extendedcraft:aether_stone",
+    "extendedcraft:void_brick",
+    "extendedcraft:solar_tile",
+    "extendedcraft:crimson_alloy_block",
+    "extendedcraft:obsidian_glass",
+    "extendedcraft:runic_pillar",
+    "extendedcraft:celestial_marble",
+    "extendedcraft:nether_core_block",
+    "extendedcraft:emerald_mesh"
+  ]
+}

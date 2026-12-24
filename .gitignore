@@ -1,0 +1,41 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea/
+
+# gradle
+build/
+.gradle/
+.gradle-cache/
+
+# run / logs
+run/
+*.log
+
+# local backups
+gradle.properties.bak
+
+# AI agent / assistant files
+.opencode/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.pi/
+.cursor/
+.cursorrules
+.windsurf/
+.cline/
+.roo/
+.aider*
+copilot-instructions.md
+.github/copilot-instructions.md

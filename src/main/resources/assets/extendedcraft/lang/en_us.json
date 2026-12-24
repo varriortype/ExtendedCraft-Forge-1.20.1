@@ -1,0 +1,18 @@
+{
+  "creativetab.extendedcraft.main_tab": "Extended Craft",
+  "block.extendedcraft.aether_stone": "Aether Stone",
+  "block.extendedcraft.void_brick": "Void Brick",
+  "block.extendedcraft.solar_tile": "Solar Tile",
+  "block.extendedcraft.lunar_planks": "Lunar Planks",
+  "block.extendedcraft.crimson_alloy_block": "Block of Crimson Alloy",
+  "block.extendedcraft.obsidian_glass": "Obsidian Glass",
+  "block.extendedcraft.runic_pillar": "Runic Pillar",
+  "block.extendedcraft.celestial_marble": "Celestial Marble",
+  "block.extendedcraft.nether_core_block": "Nether Core Block",
+  "block.extendedcraft.emerald_mesh": "Emerald Mesh",
+  "block.extendedcraft.extended_workbench": "Extended Workbench",
+  "container.extendedcraft.extended_workbench": "Extended Workbench",
+  "item.extendedcraft.aether_catalyst": "Aether Catalyst",
+  "item.extendedcraft.void_relic": "Void Relic",
+  "tooltip.extendedcraft.not_implemented": "Action not implemented yet"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "extendedcraft:extended_crafting",
+  "pattern": [
+    "  G  ",
+    " GAG ",
+    "GADAG",
+    " GAG ",
+    "  G  "
+  ],
+  "key": {
+    "G": { "item": "minecraft:glowstone_dust" },
+    "A": { "item": "minecraft:amethyst_shard" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "result": {
+    "item": "extendedcraft:aether_catalyst",
+    "count": 1
+  }
+}
