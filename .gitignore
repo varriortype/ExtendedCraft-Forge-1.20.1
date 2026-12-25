@@ -25,7 +25,7 @@ run/
 # local backups
 gradle.properties.bak
 
-# AI agent / assistant files
+# local tooling files
 .opencode/
 AGENTS.md
 CLAUDE.md
